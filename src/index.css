@@ -1,0 +1,13 @@
+@import "tailwindcss";
+:root{color-scheme:dark;--bg:#050a14;--card:#0c162acc;--ink:#e8f1ff;--mute:#93a7c4;--line:#1d3050;--ac:#22d3ee}
+:root.light{color-scheme:light;--bg:#f4f8fd;--card:#ffffffd9;--ink:#0a1830;--mute:#475a78;--line:#cfdcee;--ac:#0369a1}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Sora,system-ui,sans-serif}
+@layer components{
+.card{background:var(--card);border:1px solid var(--line);border-radius:1.25rem;padding:1.5rem;backdrop-filter:blur(12px)}
+.btn{display:inline-block;border:1px solid var(--ac);border-radius:99px;padding:.65rem 1.4rem;font-weight:600;cursor:pointer}
+.solid{background:var(--ac);color:var(--bg)}
+.field{width:100%;background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:.8rem}
+}
+.grid-bg{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(circle at 70% 40%,#000,transparent 70%)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
